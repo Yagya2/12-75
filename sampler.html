@@ -1,0 +1,195 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sampler Packs â€” 12°75°</title>
+  <meta name="description" content="Explore 12°75° sampler packs in Light, Medium-Light, Medium, Medium-Dark and Dark roast profiles from Coorg estates.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .sampler-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+      padding: 3rem 4rem;
+    }
+    @media(max-width:900px){ .sampler-grid{grid-template-columns:repeat(2,1fr);padding:2rem 1.5rem;} }
+    @media(max-width:600px){ .sampler-grid{grid-template-columns:1fr;} }
+
+    .sampler-card-body .option-group { margin-bottom: 1rem; }
+    .sampler-card-bottom {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo"><span class="logo-text">12°75°</span></a>
+    <div class="nav-links">
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="learn.html">Learn</a>
+    </div>
+    <div class="nav-actions">
+      <button class="nav-icon-btn" id="search-toggle-btn" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+      </button>
+      <button class="nav-icon-btn" data-open-cart aria-label="Cart">
+        <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-badge">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- SEARCH BAR -->
+  <div class="search-bar" id="search-bar">
+    <svg viewBox="0 0 24 24" style="width:18px;height:18px;stroke:#888;fill:none;stroke-width:2;flex-shrink:0"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="22" y2="22"/></svg>
+    <input type="text" id="search-input" placeholder="Search..." autocomplete="off">
+    <button id="search-close" style="font-size:1.1rem;color:#888;cursor:pointer;background:none;border:none;">âœ•</button>
+  </div>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <p class="page-hero-label">Curated Sets</p>
+    <h1 class="page-hero-title">Sampler Packs</h1>
+  </div>
+
+  <!-- SUB NAV -->
+  <div class="shop-filters">
+    <a href="shop.html" class="filter-btn">Shop All</a>
+    <a href="whole-bean.html" class="filter-btn">Whole Bean</a>
+    <a href="cold-brew.html" class="filter-btn">Cold Brew</a>
+    <a href="sampler.html" class="filter-btn active">Sampler Packs</a>
+  </div>
+
+  <!-- SAMPLER GRID -->
+  <div class="sampler-grid" id="sampler-grid"></div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="footer-logo">12°75°</p>
+        <p class="footer-tagline">Experience Coffee, Elevated.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="shop.html">Shop All</a>
+        <a href="whole-bean.html">Whole Bean</a>
+        <a href="cold-brew.html">Cold Brew</a>
+        <a href="sampler.html">Sampler Packs</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Contact Us</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+      <div class="footer-col">
+        <h4>Reach Out</h4>
+        <div class="social-row">
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+          </a>
+          <a href="mailto:hello@1275.coffee" class="social-icon" aria-label="Email">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Â© 2025 12°75°. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="cart.js"></script>
+  <script>
+    const samplers = [
+      { id: 'sp-light',       name: 'Light Roast Sampler Pack' },
+      { id: 'sp-med-light',   name: 'Medium-Light Roast Sampler Pack' },
+      { id: 'sp-medium',      name: 'Medium Roast Sampler Pack' },
+      { id: 'sp-med-dark',    name: 'Medium-Dark Roast Sampler Pack' },
+      { id: 'sp-dark',        name: 'Dark Roast Sampler Pack' },
+    ];
+
+    const grinds = ['Pourover', 'French Press', 'Aeropress', 'Mokapot', 'Espresso'];
+    const estates = ['Ammathi Estate', 'Siddapura Estate', 'Gonikoppal Estate'];
+
+    const grid = document.getElementById('sampler-grid');
+
+    grid.innerHTML = samplers.map((sp, i) => `
+      <div class="sampler-card">
+        <div class="sampler-card-img">
+          <img src="images/sampler_pack_real.png" alt="${sp.name}" loading="lazy"
+               style="object-fit:contain;width:100%;height:100%;padding:0.5rem;background:#fafaf8;">
+        </div>
+        <div class="sampler-card-body">
+          <p class="sampler-card-name">${sp.name}</p>
+
+          <div class="option-group">
+            <span class="option-label">Grind</span>
+            <div class="option-chips" id="sp-grind-${i}">
+              ${grinds.map((g, gi) => `<button class="chip${gi===0?' selected':''}" data-value="${g}">${g}</button>`).join('')}
+            </div>
+          </div>
+
+          <div class="option-group">
+            <span class="option-label">Estate</span>
+            <div class="option-chips" id="sp-estate-${i}">
+              ${estates.map((e, ei) => `<button class="chip${ei===0?' selected':''}" data-value="${e}">${e}</button>`).join('')}
+            </div>
+          </div>
+
+          <div class="sampler-card-bottom">
+            <div class="qty-wrapper">
+              <button class="qty-minus">-</button>
+              <span class="qty-display">1</span>
+              <button class="qty-plus">+</button>
+            </div>
+            <button class="btn-cart" style="flex:1" onclick="addSamplerToCart('${sp.id}', '${sp.name.replace(/'/g,"\\'")}', ${i})">ADD TO CART</button>
+          </div>
+        </div>
+      </div>
+    `).join('');
+
+    // Init chip selections
+    grid.querySelectorAll('.option-chips').forEach(group => {
+      group.querySelectorAll('.chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          group.querySelectorAll('.chip').forEach(c => c.classList.remove('selected'));
+          chip.classList.add('selected');
+        });
+      });
+    });
+
+    initQtyButtons();
+
+    function addSamplerToCart(id, name, i) {
+      const cards = document.querySelectorAll('.sampler-card');
+      const card = cards[i];
+      const grind = card.querySelector(`#sp-grind-${i} .chip.selected`)?.dataset.value || '';
+      const estate = card.querySelector(`#sp-estate-${i} .chip.selected`)?.dataset.value || '';
+      const qty = parseInt(card.querySelector('.qty-display')?.textContent) || 1;
+
+      Cart.addItem({ id, name, price: 500, grind, estate, quantity: qty });
+      showToast('Added to cart!');
+      openCart();
+    }
+
+    const searchToggle = document.getElementById('search-toggle-btn');
+    const searchBar = document.getElementById('search-bar');
+    const searchClose = document.getElementById('search-close');
+    const searchInput = document.getElementById('search-input');
+    searchToggle.addEventListener('click', () => { searchBar.classList.toggle('active'); if(searchBar.classList.contains('active')) searchInput.focus(); });
+    searchClose.addEventListener('click', () => searchBar.classList.remove('active'));
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whole Bean Product — 12°75°</title>
+  <meta name="description" content="Single origin whole bean coffee from Coorg estates. Select your roast, grind and size.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .pd-form { max-width: 480px; }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--mid);
+      margin: 2rem 5rem;
+      transition: color var(--transition);
+    }
+    .back-link:hover { color: var(--red); }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="nav-logo"><span class="logo-text">12°75°</span></a>
+    <div class="nav-links">
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="learn.html">Learn</a>
+    </div>
+    <div class="nav-actions">
+      <button class="nav-icon-btn" data-open-cart aria-label="Cart">
+        <svg viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-badge">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <a href="whole-bean.html" class="back-link">← Back to Whole Bean</a>
+
+  <!-- PRODUCT DETAIL -->
+  <div class="product-detail">
+
+    <!-- Gallery -->
+    <div class="pd-gallery">
+      <div class="pd-main-img">
+        <img id="pd-img" src="images/ammathi_estate_product.png" alt="Whole Bean Coffee">
+      </div>
+    </div>
+
+    <!-- Info -->
+    <div class="pd-form">
+      <p class="section-label" id="pd-subtitle">Single Origin · Coorg</p>
+      <h1 class="pd-name" id="pd-name">AMMATHI ESTATE</h1>
+      <p class="pd-price" id="pd-price">₹1,150</p>
+
+      <hr class="pd-divider">
+
+      <!-- ROAST -->
+      <div class="option-group">
+        <span class="option-label">Roast</span>
+        <div class="option-chips" id="roast-chips">
+          <button class="chip selected" data-value="Light">Light</button>
+          <button class="chip" data-value="Medium Light">Medium Light</button>
+          <button class="chip" data-value="Medium">Medium</button>
+          <button class="chip" data-value="Medium Dark">Medium Dark</button>
+          <button class="chip" data-value="Dark">Dark</button>
+        </div>
+      </div>
+
+      <!-- GRIND -->
+      <div class="option-group">
+        <span class="option-label">Grind</span>
+        <div class="option-chips" id="grind-chips">
+          <button class="chip selected" data-value="Pourover">Pourover</button>
+          <button class="chip" data-value="French Press">French Press</button>
+          <button class="chip" data-value="Aeropress">Aeropress</button>
+          <button class="chip" data-value="Mokapot">Mokapot</button>
+          <button class="chip" data-value="Espresso">Espresso</button>
+        </div>
+      </div>
+
+      <!-- SIZE -->
+      <div class="option-group">
+        <span class="option-label">Size</span>
+        <div class="option-chips" id="size-chips">
+          <button class="chip selected" data-value="250g" data-price="1150">250g</button>
+          <button class="chip" data-value="500g" data-price="2300">500g</button>
+          <button class="chip" data-value="1kg" data-price="4600">1kg</button>
+        </div>
+      </div>
+
+      <hr class="pd-divider">
+
+      <!-- QUANTITY -->
+      <div style="margin-bottom:1rem;">
+        <span class="option-label">Quantity</span>
+        <div class="qty-wrapper">
+          <button class="qty-minus">−</button>
+          <span class="qty-display">1</span>
+          <button class="qty-plus">+</button>
+        </div>
+      </div>
+
+      <!-- ADD TO CART -->
+      <button class="btn-cart" id="wb-add-cart">ADD TO CART</button>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="footer-logo">12°75°</p>
+        <p class="footer-tagline">Experience Coffee, Elevated.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="shop.html">Shop All</a>
+        <a href="whole-bean.html">Whole Bean</a>
+        <a href="cold-brew.html">Cold Brew</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Contact Us</a>
+        <a href="#">Terms & Conditions</a>
+      </div>
+      <div class="footer-col">
+        <h4>Reach Out</h4>
+        <div class="social-row">
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-icon" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+          </a>
+          <a href="mailto:hello@1275.coffee" class="social-icon" aria-label="Email">
+            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 12°75°. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="cart.js"></script>
+  <script>
+    // Product data
+    const products = {
+      ammathi:   { name: 'AMMATHI ESTATE',   img: 'images/ammathi_estate_product.png',   sub: 'Single Origin · Coorg' },
+      siddapura: { name: 'SIDDAPURA ESTATE', img: 'images/siddapura_estate_product.png', sub: 'Single Origin · Coorg' },
+      gonikoppal:{ name: 'GONIKOPPAL ESTATE',img: 'images/gonikoppal_estate_product.png',sub: 'Single Origin · Coorg' },
+    };
+
+    const sizePrices = { '250g': 1150, '500g': 2300, '1kg': 4600 };
+
+    // Load product from URL param
+    const params = new URLSearchParams(window.location.search);
+    const key = params.get('product') || 'ammathi';
+    const product = products[key] || products.ammathi;
+
+    document.getElementById('pd-name').textContent = product.name;
+    document.getElementById('pd-subtitle').textContent = product.sub;
+    document.getElementById('pd-img').src = product.img;
+    document.getElementById('pd-img').alt = product.name;
+
+    // State
+    let selected = { roast: 'Light', grind: 'Pourover', size: '250g', price: 1150 };
+
+    // Chip selection
+    function initChips(groupId, key) {
+      document.getElementById(groupId).querySelectorAll('.chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          document.getElementById(groupId).querySelectorAll('.chip').forEach(c => c.classList.remove('selected'));
+          chip.classList.add('selected');
+          selected[key] = chip.dataset.value;
+          if (key === 'size') {
+            selected.price = parseInt(chip.dataset.price);
+            document.getElementById('pd-price').textContent = '₹' + selected.price.toLocaleString('en-IN');
+          }
+        });
+      });
+    }
+
+    initChips('roast-chips', 'roast');
+    initChips('grind-chips', 'grind');
+    initChips('size-chips', 'size');
+
+    // Add to cart
+    document.getElementById('wb-add-cart').addEventListener('click', () => {
+      const qty = parseInt(document.querySelector('.qty-display').textContent) || 1;
+      Cart.addItem({
+        id: key,
+        name: product.name,
+        price: selected.price,
+        size: selected.size,
+        roast: selected.roast,
+        grind: selected.grind,
+        quantity: qty
+      });
+      showToast('Added to cart!');
+      openCart();
+    });
+
+    const searchToggle = document.getElementById && document.getElementById('search-toggle-btn');
+  </script>
+</body>
+</html>

@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>12°75° | Experience Coffee, Elevated</title>
+  <meta name="description"
+    content="12°75° is a premium single origin coffee brand rooted in Coorg. Discover whole bean, cold brew, and sampler packs crafted with precision and passion.">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="main-navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-text">12°75°</span>
+    </a>
+
+    <div class="nav-links">
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="learn.html">Learn</a>
+    </div>
+
+    <div class="nav-actions">
+      <button class="nav-icon-btn" id="search-toggle-btn" aria-label="Search">
+        <svg viewBox="0 0 24 24">
+          <circle cx="11" cy="11" r="7" />
+          <line x1="16.5" y1="16.5" x2="22" y2="22" />
+        </svg>
+      </button>
+      <button class="nav-icon-btn" data-open-cart aria-label="Cart">
+        <svg viewBox="0 0 24 24">
+          <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <path d="M16 10a4 4 0 01-8 0" />
+        </svg>
+        <span class="cart-badge">0</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Search Bar -->
+  <div class="search-bar" id="search-bar">
+    <svg viewBox="0 0 24 24" style="width:18px;height:18px;stroke:#888;fill:none;stroke-width:2;flex-shrink:0">
+      <circle cx="11" cy="11" r="7" />
+      <line x1="16.5" y1="16.5" x2="22" y2="22" />
+    </svg>
+    <input type="text" id="search-input" placeholder="Search coffees, brews..." autocomplete="off">
+    <button id="search-close" style="font-size:1.1rem;color:#888;cursor:pointer;background:none;border:none;">✕</button>
+  </div>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero hero-minimal">
+    <img class="hero-img" src="images/hero_coorg_misty.png" alt="12°75° — Single Origin Coffee from Coorg"
+      loading="eager">
+    <div class="hero-light-overlay"></div>
+    <div class="hero-minimal-content">
+      <h1 class="hero-logo-red">12°75°</h1>
+    </div>
+  </section>
+
+  <!-- ==================== FEATURES STRIP ==================== -->
+  <section class="features-strip">
+    <div class="feature-item">
+      <svg class="feature-icon" viewBox="0 0 24 24">
+        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+      </svg>
+      <h3 class="feature-title">Precision Crafted</h3>
+      <p class="feature-desc">Carefully developed for consistent, refined flavour.</p>
+    </div>
+    <div class="feature-item">
+      <svg class="feature-icon" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="10" />
+        <line x1="2" y1="12" x2="22" y2="12" />
+        <path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z" />
+      </svg>
+      <h3 class="feature-title">Origin Focused</h3>
+      <p class="feature-desc">Sourced from high-quality coffee origin.</p>
+    </div>
+    <div class="feature-item">
+      <svg class="feature-icon" viewBox="0 0 24 24">
+        <path d="M18 8h1a4 4 0 010 8h-1" />
+        <path d="M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z" />
+        <line x1="6" y1="1" x2="6" y2="4" />
+        <line x1="10" y1="1" x2="10" y2="4" />
+        <line x1="14" y1="1" x2="14" y2="4" />
+      </svg>
+      <h3 class="feature-title">Made for Convenience</h3>
+      <p class="feature-desc">Premium coffee, ready for your everyday lifestyle.</p>
+    </div>
+  </section>
+
+  <!-- ==================== COLLECTION ==================== -->
+  <section class="collection-section">
+    <div class="collection-header">
+      <h2 class="collection-title">Explore our collection</h2>
+    </div>
+    <div class="collection-grid">
+      <a href="whole-bean.html" class="collection-card">
+        <img src="images/ammathi_estate_product.png" alt="Whole Bean Coffee"
+          onerror="this.src='images/coffee_beans_collection.png';this.onerror=null;">
+        <div class="collection-card-overlay">
+          <p class="collection-card-title">Whole Bean</p>
+          <span class="collection-card-link">Shop Now →</span>
+        </div>
+      </a>
+      <a href="cold-brew.html" class="collection-card">
+        <img src="images/cold_brew_classic.png" alt="Cold Brew Cans"
+          onerror="this.src='images/cold_brew_collection.png';this.onerror=null;">
+        <div class="collection-card-overlay">
+          <p class="collection-card-title">Cold Brew</p>
+          <span class="collection-card-link">Shop Now →</span>
+        </div>
+      </a>
+      <a href="sampler.html" class="collection-card">
+        <img src="images/sampler_pack_real.png" alt="Sampler Packs"
+          onerror="this.src='images/sampler_pack_collection.png';this.onerror=null;">
+        <div class="collection-card-overlay">
+          <p class="collection-card-title">Sampler Packs</p>
+          <span class="collection-card-link">Shop Now →</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ==================== KNOW YOUR BREW ==================== -->
+  <section class="brew-section">
+    <div class="brew-header">
+      <h2 class="brew-title">KNOW YOUR BREW</h2>
+    </div>
+    <div class="brew-grid">
+      <!-- AeroPress -->
+      <div class="brew-card">
+        <h3 class="brew-card-title">Aeropress</h3>
+        <ul class="brew-steps">
+          <li>Invert the aeropress</li>
+          <li>Rinse the paper filter with water</li>
+          <li>Add 18g coffee</li>
+          <li>First Pour — 50 grams</li>
+          <li>Stir Twice</li>
+          <li>Second Pour — 150 grams</li>
+          <li>Stir Twice</li>
+          <li>Close the lid</li>
+          <li>Invert the Aeropress</li>
+          <li>Pour in a cup and enjoy</li>
+        </ul>
+      </div>
+      <!-- French Press -->
+      <div class="brew-card">
+        <h3 class="brew-card-title">French Press</h3>
+        <ul class="brew-steps">
+          <li>Add 18g ground coffee</li>
+          <li>Add 250ml of 90°C water</li>
+          <li>Stir and let the coffee brew for 4 minutes</li>
+          <li>Pour in a cup and enjoy</li>
+        </ul>
+      </div>
+      <!-- Pour Over -->
+      <div class="brew-card">
+        <h3 class="brew-card-title">Pour Over</h3>
+        <ul class="brew-steps">
+          <li>Rinse the Filter Paper with water</li>
+          <li>Add 20g of ground coffee</li>
+          <li>First Pour — 50 grams</li>
+          <li>Second Pour — 100 grams</li>
+          <li>Third Pour — 150 grams</li>
+          <li>Pour in a cup and enjoy</li>
+        </ul>
+      </div>
+      <!-- MokaPot -->
+      <div class="brew-card">
+        <h3 class="brew-card-title">Mokapot</h3>
+        <ul class="brew-steps">
+          <li>Fill water below valve</li>
+          <li>Add fine coffee (no tamping)</li>
+          <li>Brew on low heat</li>
+          <li>Remove when it bubbles</li>
+          <li>Pour in a cup and enjoy</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT 12°75° ==================== -->
+  <section class="about-section">
+    <div class="about-text">
+      <p class="about-label">Our Story</p>
+      <h2 class="about-heading">ABOUT 12°75°</h2>
+      <div>
+        <p>In today's fast paced routines, coffee often becomes rushed and disconnected from its origin. 12°75° was
+          created to change that, by bringing coffee back to where it truly begins, the land.</p>
+        <p>Named after the latitude and longitude of Coorg, the brand is rooted in its origin. Every cup traces back to
+          a place, a climate and a craft, making the experience more intentional, personal and real.</p>
+        <p>Inspired by the idea that coffee is not just a beverage but a journey, 12°75° changes everyday coffee into a
+          layered experience. Our range of single origin coffees, personalised roast profiles and ready-to-drink cold
+          brews is designed to make choice easy without compromising quality.</p>
+        <p>Crafted with a focus on sourcing, roasting and balance every product delivers a consistent and fine
+          experience.</p>
+        <p>We are building more than a coffee brand. We are shaping modern coffee culture, where origin, craft and
+          convenience come together to make everyday coffee feel premium, intentional and easy.</p>
+      </div>
+    </div>
+    <div class="about-img-wrap">
+      <img src="images/from_origin_to_cup.png" alt="From Origin to Cup — 12°75° Coffee Journey"
+        onerror="this.src='images/about_coorg_coffee.png';this.onerror=null;">
+    </div>
+  </section>
+
+  <!-- ==================== KNOW YOUR COFFEE ==================== -->
+  <section class="kyc-section">
+    <div class="kyc-img-wrap">
+      <img src="images/know_your_coffee_roasting.png" alt="Precision Coffee Roasting at 12°75°">
+    </div>
+    <div>
+      <h2 class="kyc-heading">KNOW YOUR COFFEE</h2>
+      <p class="kyc-text">We source premium coffees from top estates, treating roasting as an art. Every bag ordered is
+        crafted with care, following international pre- and post-roasting standards. Green beans are stored in a
+        temperature-controlled, humidified space, hand-sorted for defects, and packed in eco-friendly bags. Key
+        variables like water activity, density, and moisture are checked before roasting, along with humidity and
+        temperature in the roasting area. Our Roaster ensures precision, and beans are rechecked to guarantee you
+        receive pure quality.</p>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <p class="footer-logo">12°75°</p>
+        <p class="footer-tagline">Experience Coffee, Elevated.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About Us</a>
+        <a href="learn.html">Learn</a>
+        <a href="checkout.html">Checkout</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="#">Contact Us</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us on Instagram</h4>
+        <p>Reach Out</p>
+        <div class="social-row">
+          <!-- Instagram -->
+          <a href="#" class="social-icon" aria-label="Instagram">
+            <svg viewBox="0 0 24 24">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <!-- WhatsApp -->
+          <a href="#" class="social-icon" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+            </svg>
+          </a>
+          <!-- Email -->
+          <a href="mailto:hello@1275.coffee" class="social-icon" aria-label="Email">
+            <svg viewBox="0 0 24 24">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 12°75°. All rights reserved.</p>
+      <p>Named after Coorg — 12°N 75°E</p>
+    </div>
+  </footer>
+
+  <script src="cart.js"></script>
+  <script>
+    // Search toggle
+    const searchToggle = document.getElementById('search-toggle-btn');
+    const searchBar = document.getElementById('search-bar');
+    const searchClose = document.getElementById('search-close');
+    const searchInput = document.getElementById('search-input');
+
+    searchToggle.addEventListener('click', () => {
+      searchBar.classList.toggle('active');
+      if (searchBar.classList.contains('active')) searchInput.focus();
+    });
+    searchClose.addEventListener('click', () => searchBar.classList.remove('active'));
+  </script>
+</body>
+
+</html>
